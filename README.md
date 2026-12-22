@@ -2,17 +2,16 @@
   <img src="./banner.svg" alt="J.A.R.V.I.S, systemv78. Crafting with letters, symbols and sum tea." width="100%">
 </p>
 
-### Hi, I’m Puspal 👋
+### Hello, I’m Puspal
 
-I’m a 4th-year student at VIT Bhopal University, and I run **Rajdeep Digitech**.
-I’m working toward system software engineering: the layer where code meets the machine.
+I’m a 4th-year student at VIT Bhopal University
 
 **Open to Machine Learning and Java Backend roles.**
 
 ```cpp
 struct Puspal {
     const char* learning[4] = {"C++", "operating systems", "parallel algorithms", "CUDA"};
-    const char* building[2] = {"E.D.I.T.H (.NET WPF)", "a Unity game"};
+    const char* building[2] = {"E.D.I.T.H (.NET)", "a Unity game"};
     bool needs_tea = true;
 };
 ```
@@ -23,7 +22,7 @@ struct Puspal {
 <img alt="C" src="https://img.shields.io/badge/C-1d0f05?style=for-the-badge&logo=c&logoColor=f7b23b">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1d0f05?style=for-the-badge&logo=cplusplus&logoColor=f7b23b">
 <img alt="C#" src="https://img.shields.io/badge/C%23-1d0f05?style=for-the-badge">
-<img alt=".NET WPF" src="https://img.shields.io/badge/.NET_WPF-1d0f05?style=for-the-badge&logo=dotnet&logoColor=f7b23b">
+<img alt="NET" src="https://img.shields.io/badge/.NET_WPF-1d0f05?style=for-the-badge&logo=dotnet&logoColor=f7b23b">
 <img alt="Unity" src="https://img.shields.io/badge/Unity-1d0f05?style=for-the-badge&logo=unity&logoColor=f7b23b">
 <img alt="Blender" src="https://img.shields.io/badge/Blender-1d0f05?style=for-the-badge&logo=blender&logoColor=f7b23b">
 <img alt="Java" src="https://img.shields.io/badge/Java-1d0f05?style=for-the-badge&logo=openjdk&logoColor=f7b23b">
@@ -36,7 +35,7 @@ struct Puspal {
 
 ### Currently building
 
-- **E.D.I.T.H**, a desktop app built with .NET WPF
+- **E.D.I.T.H**, a desktop app built with .NET
 - **A game** made in Unity with C#, using Blender for the 3D side
 
 ### Repositories
