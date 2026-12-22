@@ -1,52 +1,74 @@
 <p align="center">
-  <img src="./banner.svg" alt="J.A.R.V.I.S, systemv78. Crafting with letters, symbols and sum tea." width="100%">
+  <img src="./banner.svg" alt="Puspal Ghosal, systemv78. Crafting with letters, symbols and sum tea." width="100%">
 </p>
 
-### Hello, I’m Puspal
-
-I’m a 4th-year student at VIT Bhopal University
-
-**Open to Machine Learning and Java Backend roles.**
-
-```cpp
-struct Puspal {
-    const char* learning[4] = {"C++", "operating systems", "parallel algorithms", "CUDA"};
-    const char* building[2] = {"E.D.I.T.H (.NET)", "a Unity game"};
-    bool needs_tea = true;
-};
-```
-
-### Toolbox
-
-<p>
-<img alt="C" src="https://img.shields.io/badge/C-1d0f05?style=for-the-badge&logo=c&logoColor=f7b23b">
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1d0f05?style=for-the-badge&logo=cplusplus&logoColor=f7b23b">
-<img alt="C#" src="https://img.shields.io/badge/C%23-1d0f05?style=for-the-badge">
-<img alt="NET" src="https://img.shields.io/badge/.NET_WPF-1d0f05?style=for-the-badge&logo=dotnet&logoColor=f7b23b">
-<img alt="Unity" src="https://img.shields.io/badge/Unity-1d0f05?style=for-the-badge&logo=unity&logoColor=f7b23b">
-<img alt="Blender" src="https://img.shields.io/badge/Blender-1d0f05?style=for-the-badge&logo=blender&logoColor=f7b23b">
-<img alt="Java" src="https://img.shields.io/badge/Java-1d0f05?style=for-the-badge&logo=openjdk&logoColor=f7b23b">
-<img alt="Python" src="https://img.shields.io/badge/Python-1d0f05?style=for-the-badge&logo=python&logoColor=f7b23b">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-1d0f05?style=for-the-badge&logo=springboot&logoColor=f7b23b">
-<img alt="Flask" src="https://img.shields.io/badge/Flask-1d0f05?style=for-the-badge&logo=flask&logoColor=f7b23b">
-<img alt="Git" src="https://img.shields.io/badge/Git-1d0f05?style=for-the-badge&logo=git&logoColor=f7b23b">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-1d0f05?style=for-the-badge&logo=linux&logoColor=f7b23b">
+<p align="center">
+  Fourth-year university student working across machine learning, backend and systems programming.<br>
+  <b>Open to Machine Learning and Java Backend roles.</b>
 </p>
 
-### Currently building
+## Toolbox
 
-- **E.D.I.T.H**, a desktop app built with .NET
-- **A game** made in Unity with C#, using Blender for the 3D side
+<h4 align="center">Languages</h4>
 
-### Repositories
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/c/ec8821" alt="C" height="40"><br><sub>C</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/cplusplus/ec8821" alt="C++" height="40"><br><sub>C++</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/csharp/csharp-original.svg" alt="C#" height="40"><br><sub>C#</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/python/ec8821" alt="Python" height="40"><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/openjdk/ec8821" alt="Java" height="40"><br><sub>Java</sub></td>
+  </tr>
+</table>
 
-| Repository | What it is |
-|---|---|
-| [budgie-os](https://github.com/systemv78/budgie-os) | Budgie OS |
-| [company-page](https://github.com/systemv78/company-page) | Company web page |
-| [rajdeepdigitech](https://github.com/systemv78/rajdeepdigitech) | Rajdeep Digitech info |
-| [myFlaskApp](https://github.com/systemv78/myFlaskApp) | My first Flask application |
+<h4 align="center">Frameworks</h4>
 
-### Say hello
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/django/ec8821" alt="Django" height="40"><br><sub>Django</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/fastapi/ec8821" alt="FastAPI" height="40"><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/flask/ec8821" alt="Flask" height="40"><br><sub>Flask</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/springboot/ec8821" alt="Spring Boot" height="40"><br><sub>Spring Boot</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/dotnet/ec8821" alt=".NET WPF" height="40"><br><sub>.NET WPF</sub></td>
+  </tr>
+</table>
 
-<a href="mailto:rajdeepdigitech@gmail.com"><img alt="Email" src="https://img.shields.io/badge/rajdeepdigitech%40gmail.com-ec8821?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<h4 align="center">Machine learning and data</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pytorch/ec8821" alt="PyTorch" height="40"><br><sub>PyTorch</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/tensorflow/ec8821" alt="TensorFlow" height="40"><br><sub>TensorFlow</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/opencv/ec8821" alt="OpenCV" height="40"><br><sub>OpenCV</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/numpy/ec8821" alt="NumPy" height="40"><br><sub>NumPy</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pandas/ec8821" alt="Pandas" height="40"><br><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/scikitlearn/ec8821" alt="scikit-learn" height="40"><br><sub>scikit-learn</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/seaborn/seaborn-original.svg" alt="Seaborn" height="40"><br><sub>Seaborn</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/ec8821" alt="Ollama" height="40"><br><sub>Ollama</sub></td>
+  </tr>
+</table>
+
+<h4 align="center">Platform and tools</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/ubuntu/ec8821" alt="Ubuntu (main OS)" height="40"><br><sub>Ubuntu (main OS)</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/git/ec8821" alt="Git" height="40"><br><sub>Git</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/unity/ec8821" alt="Unity" height="40"><br><sub>Unity</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/blender/ec8821" alt="Blender" height="40"><br><sub>Blender</sub></td>
+  </tr>
+</table>
+
+## Currently building
+
+- **E.D.I.T.H**, a desktop app in .NET WPF
+- **A game** in Unity with C# and Blender
+
+## Repositories
+
+- [budgie-os](https://github.com/systemv78/budgie-os)
+- [myFlaskApp](https://github.com/systemv78/myFlaskApp): my first Flask application
+
+<p align="center">
+  <a href="mailto:rajdeepdigitech@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-ec8821?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
