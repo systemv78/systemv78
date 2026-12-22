@@ -13,11 +13,11 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/c/ec8821" alt="C" height="40"><br><sub>C</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/cplusplus/ec8821" alt="C++" height="40"><br><sub>C++</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/c/c-original.svg" alt="C" height="40"><br><sub>C</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/cplusplus/cplusplus-original.svg" alt="C++" height="40"><br><sub>C++</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/csharp/csharp-original.svg" alt="C#" height="40"><br><sub>C#</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/python/ec8821" alt="Python" height="40"><br><sub>Python</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/openjdk/ec8821" alt="Java" height="40"><br><sub>Java</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" alt="Python" height="40"><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/java/java-original.svg" alt="Java" height="40"><br><sub>Java</sub></td>
   </tr>
 </table>
 
@@ -25,11 +25,11 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/django/ec8821" alt="Django" height="40"><br><sub>Django</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/fastapi/ec8821" alt="FastAPI" height="40"><br><sub>FastAPI</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/flask/ec8821" alt="Flask" height="40"><br><sub>Flask</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/springboot/ec8821" alt="Spring Boot" height="40"><br><sub>Spring Boot</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/dotnet/ec8821" alt=".NET WPF" height="40"><br><sub>.NET WPF</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/django/white"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/django/django-plain.svg" alt="Django" height="40"></picture><br><sub>Django</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="40"><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/white"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/flask/flask-original.svg" alt="Flask" height="40"></picture><br><sub>Flask</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/spring/spring-original.svg" alt="Spring Boot" height="40"><br><sub>Spring Boot</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dot-net/dot-net-original.svg" alt=".NET WPF" height="40"><br><sub>.NET WPF</sub></td>
   </tr>
 </table>
 
@@ -37,14 +37,14 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pytorch/ec8821" alt="PyTorch" height="40"><br><sub>PyTorch</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/tensorflow/ec8821" alt="TensorFlow" height="40"><br><sub>TensorFlow</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/opencv/ec8821" alt="OpenCV" height="40"><br><sub>OpenCV</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/numpy/ec8821" alt="NumPy" height="40"><br><sub>NumPy</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pandas/ec8821" alt="Pandas" height="40"><br><sub>Pandas</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/scikitlearn/ec8821" alt="scikit-learn" height="40"><br><sub>scikit-learn</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" height="40"><br><sub>PyTorch</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" height="40"><br><sub>TensorFlow</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/opencv/opencv-original.svg" alt="OpenCV" height="40"><br><sub>OpenCV</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/numpy/numpy-original.svg" alt="NumPy" height="40"><br><sub>NumPy</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pandas/pandas-original.svg" alt="Pandas" height="40"><br><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" height="40"><br><sub>scikit-learn</sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/seaborn/seaborn-original.svg" alt="Seaborn" height="40"><br><sub>Seaborn</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/ec8821" alt="Ollama" height="40"><br><sub>Ollama</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/white"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/ollama/ollama-original.svg" alt="Ollama" height="40"></picture><br><sub>Ollama</sub></td>
   </tr>
 </table>
 
@@ -52,10 +52,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/ubuntu/ec8821" alt="Ubuntu (main OS)" height="40"><br><sub>Ubuntu (main OS)</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/git/ec8821" alt="Git" height="40"><br><sub>Git</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/unity/ec8821" alt="Unity" height="40"><br><sub>Unity</sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/blender/ec8821" alt="Blender" height="40"><br><sub>Blender</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu (main OS)" height="40"><br><sub>Ubuntu (main OS)</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" alt="Git" height="40"><br><sub>Git</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/unity/white"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/unity/unity-original.svg" alt="Unity" height="40"></picture><br><sub>Unity</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/blender/blender-original.svg" alt="Blender" height="40"><br><sub>Blender</sub></td>
   </tr>
 </table>
 
